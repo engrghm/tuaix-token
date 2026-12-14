@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1226"/>
+      <stop offset="1" stop-color="#1C1646"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="mark" gradientUnits="userSpaceOnUse" x1="250" y1="290" x2="760" y2="800">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.55" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="disc"><circle cx="512" cy="512" r="500"/></clipPath>
+  </defs>
+
+  <!-- background disc -->
+  <circle cx="512" cy="512" r="500" fill="url(#bg)"/>
+  <g clip-path="url(#disc)">
+    <circle cx="512" cy="470" r="420" fill="url(#halo)"/>
+    <!-- faint circuit traces -->
+    <g stroke="#94A3B8" stroke-opacity="0.13" stroke-width="6" fill="none" stroke-linecap="round">
+      <path d="M120 345 H200"/>
+      <path d="M824 345 H904"/>
+      <path d="M512 860 V940"/>
+      <path d="M170 520 L250 440"/>
+      <path d="M854 520 L774 440"/>
+    </g>
+  </g>
+
+  <!-- inner fine ring -->
+  <circle cx="512" cy="512" r="418" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4"/>
+  <!-- gradient outer ring -->
+  <circle cx="512" cy="512" r="468" fill="none" stroke="url(#ring)" stroke-width="24"/>
+
+  <!-- glow layer -->
+  <g filter="url(#glow)" opacity="0.75">
+    <rect x="282" y="290" width="460" height="110" rx="55" fill="url(#mark)"/>
+    <rect x="457" y="290" width="110" height="370" rx="55" fill="url(#mark)"/>
+    <rect x="462" y="700" width="100" height="100" rx="18" transform="rotate(45 512 750)" fill="url(#mark)"/>
+  </g>
+
+  <!-- T monogram -->
+  <g fill="url(#mark)">
+    <rect x="282" y="290" width="460" height="110" rx="55"/>
+    <rect x="457" y="290" width="110" height="370" rx="55"/>
+    <!-- data node (diamond) -->
+    <rect x="472" y="710" width="80" height="80" rx="14" transform="rotate(45 512 750)"/>
+    <!-- side nodes -->
+    <circle cx="218" cy="345" r="26"/>
+    <circle cx="806" cy="345" r="26"/>
+  </g>
+
+  <!-- subtle highlight on crossbar -->
+  <rect x="312" y="306" width="400" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.18"/>
+</svg>

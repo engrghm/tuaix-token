@@ -1,0 +1,6 @@
+{
+  "name": "Tuaix",
+  "symbol": "TUAIX",
+  "description": "TUAIX is a fixed-supply Token-2022 token on Solana. Total supply: 50,000,000 TUAIX. The mint authority has been permanently revoked, so no new tokens can ever be created.",
+  "image": "https://raw.githubusercontent.com/engrghm/tuaix-token/main/tuaix-logo.png"
+}
